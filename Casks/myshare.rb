@@ -1,6 +1,6 @@
 cask "myshare" do
-  version "0.1.0,43"
-  sha256 "a744b1f012f7ed380b0d53cd949d89bc1bdaa1870ce9c2a093048e2cceb5484d"
+  version "0.1.0,45"
+  sha256 "a384fe4c3801a0ee864b02d0c73ec7e6a5ee35a265d3468e53c79d3da740ed9d"
 
   url "https://github.com/darkmatterstudio/homebrew-tap/releases/download/myshare-#{version.csv.first}-#{version.csv.second}/MyShare.zip"
   name "MyShare"
