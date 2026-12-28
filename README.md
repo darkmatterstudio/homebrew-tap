@@ -5,6 +5,7 @@ Mac apps of ours, to install with [Homebrew](https://brew.sh).
 | App | Install |
 | --- | --- |
 | MyShare: folders of a NAS in Finder, and mounted as volumes | `brew install --cask darkmatterstudio/tap/myshare` |
+| FlakTrak: plays the music of a Jellyfin server or a NAS | `brew install --cask darkmatterstudio/tap/flaktrak` |
 
 The apps update themselves. To remove one: `brew uninstall --cask myshare`.
 
