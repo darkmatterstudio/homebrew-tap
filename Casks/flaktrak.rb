@@ -1,6 +1,6 @@
 cask "flaktrak" do
-  version "0.1.0,84"
-  sha256 "41c7cd0a6d11ce1c6df29f8d57cfc5dd3760636cdce76403656b21d15523dda0"
+  version "0.1.0,87"
+  sha256 "eb0d71f0eacdc5af9727648dc5d99fbf7ec0b7949246e22e3f8a57468ee0c8d1"
 
   url "https://github.com/darkmatterstudio/homebrew-tap/releases/download/flaktrak-#{version.csv.first}-#{version.csv.second}/FlakTrak.zip"
   name "FlakTrak"
