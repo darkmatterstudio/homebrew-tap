@@ -1,17 +1,3 @@
 # Dark Matter Studio's Homebrew tap
 
-Mac apps of ours, to install with [Homebrew](https://brew.sh).
-
-| App | Install |
-| --- | --- |
-| FlakTrak: plays the music of a Jellyfin server or a NAS | `brew install --cask darkmatterstudio/tap/flaktrak` |
-
-The apps update themselves. To remove one: `brew uninstall --cask flaktrak`.
-
-## What is where
-
-- `Casks/` has a recipe for each app: its version, where the download is, and its checksum. The first release of an app adds it.
-- The releases have the downloads, tagged with the app, version and build, such as `flaktrak-0.1.0-130`.
-- `updates/` has a file for each app that says which version is the newest. The app looks there.
-
-All of it is written by the release script of each app, so do not edit it by hand.
+The apps that were here have moved to [klausencraft/homebrew-tap](https://github.com/klausencraft/homebrew-tap). This tap has no apps any more.
